@@ -1,0 +1,17 @@
+[package]
+name = "tinylang"
+version = "0.1.0"
+description = "TinyLang — a small block-scoped expression language compiler. Dragon Book Ch. 2."
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[[example]]
+name = "feel_the_problem"
+path = "examples/feel_the_problem.rs"
+
+[dependencies]
